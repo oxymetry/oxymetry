@@ -1,5 +1,5 @@
 {
- "key": "cdc123ce",
+ "key": "184eb14f",
  "stars": 1,
  "contributions": 4,
  "repos": 1,
@@ -84,9 +84,13 @@
    {
     "c": 0,
     "day": 27,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 28,
     "today": true
    },
-   null,
    null,
    null,
    null,
